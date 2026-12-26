@@ -3,12 +3,12 @@
    medium. Keep them in step with design/brand-kit/tokens/brand.css. */
 :root{
   --ground:#FDFDFD; --surface:#F7F5F4; --ink:#1C1B19; --ink-2:#6A675D; --ink-3:#716E63;
-  --rule:#E9E9E7;
+  --rule:#E9E9E7; --accent:#000000; --on-accent:#FFFFFF; --cell:#EAE7E3; --dot:#D5D1CC;
 }
 @media (prefers-color-scheme:dark){
   :root{
     --ground:#000000; --surface:#1A1917; --ink:#F5F4F0; --ink-2:#B2AEA4; --ink-3:#9E998F;
-    --rule:#2A2825;
+    --rule:#2A2825; --accent:#F5F4F0; --on-accent:#000000; --cell:#23211E; --dot:#3A3733;
   }
 }
 *{box-sizing:border-box}
